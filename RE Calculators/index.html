@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Calculator Suite</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>Investment Calculator Suite</h1>
+                <p class="subtitle">Professional-Grade Analysis Tools</p>
+            </div>
+        </header>
+
+        <div class="calculator-selector">
+            <div class="selector-header">
+                <label for="calculatorSelect">Select Calculator</label>
+            </div>
+            <select id="calculatorSelect">
+                <option value="">-- Choose a Calculator --</option>
+                <optgroup label="Advanced Analysis">
+                    <option value="dcf">1. Before-Tax 5-Year Discounted Cash Flow Analysis</option>
+                    <option value="tvm">2. Time Value of Money</option>
+                    <option value="npv-irr-annual">3. NPV-IRR Annual Calculator (T-Bar Method)</option>
+                    <option value="npv-irr-annuities">4. NPV-IRR Annuities</option>
+                </optgroup>
+                <optgroup label="Loan Analysis">
+                    <option value="mortgage-amortization">5. Mortgage Periodic Amortization Schedule</option>
+                    <option value="mortgage-annual">6. Mortgage Amortization Annual Summary</option>
+                    <option value="interest-only">26. Interest-Only Payment</option>
+                </optgroup>
+                <optgroup label="Statistical & Mathematical">
+                    <option value="statistics">7. Basic Statistical Functions</option>
+                    <option value="math">8. Basic Math Functions</option>
+                    <option value="capital-accumulation">9. Capital Accumulation</option>
+                </optgroup>
+                <optgroup label="Property Valuation">
+                    <option value="cap-rate">10. Cap Rate</option>
+                    <option value="grm">14. Gross Rent Multiplier (GRM)</option>
+                    <option value="price-per-sf">15. Price Per Square Foot</option>
+                </optgroup>
+                <optgroup label="Income & Cash Flow">
+                    <option value="cash-flow">11. Cash Flow</option>
+                    <option value="noi">16. Net Operating Income (NOI)</option>
+                    <option value="oer">17. Operating Expense Ratio</option>
+                </optgroup>
+                <optgroup label="Return Metrics">
+                    <option value="coc">12. Cash-on-Cash Return</option>
+                    <option value="roi">13. Return on Investment (ROI)</option>
+                    <option value="irr">18. Internal Rate of Return (IRR)</option>
+                    <option value="npv">19. Net Present Value (NPV)</option>
+                    <option value="equity-multiple">20. Equity Multiple</option>
+                </optgroup>
+                <optgroup label="Lender Metrics">
+                    <option value="debt-yield">21. Debt Yield</option>
+                    <option value="dscr">23. Debt Service Coverage Ratio (DSCR)</option>
+                    <option value="ltv">24. Loan-to-Value (LTV)</option>
+                    <option value="dti">25. Debt-to-Income (DTI)</option>
+                </optgroup>
+                <optgroup label="Risk Analysis">
+                    <option value="break-even">22. Break-Even Analysis</option>
+                </optgroup>
+            </select>
+        </div>
+
+        <div id="calculatorContainer">
+            <!-- Calculator forms will be dynamically loaded here -->
+            <div class="welcome-message">
+                <h2>Available Calculators</h2>
+                <p>Select a calculator from the dropdown menu above to begin your analysis.</p>
+                
+                <div class="category-guide">
+                    <div class="category-item">
+                        <h3>Advanced Analysis</h3>
+                        <p>Comprehensive investment analysis tools including discounted cash flow, time value of money, and NPV-IRR calculations for multi-year projections.</p>
+                    </div>
+                    
+                    <div class="category-item">
+                        <h3>Loan Analysis</h3>
+                        <p>Mortgage amortization schedules and payment calculations to analyze loan structures and debt service requirements.</p>
+                    </div>
+                    
+                    <div class="category-item">
+                        <h3>Property Valuation</h3>
+                        <p>Quick valuation tools including cap rate, gross rent multiplier, and price per square foot calculations for property assessment.</p>
+                    </div>
+                    
+                    <div class="category-item">
+                        <h3>Income & Cash Flow</h3>
+                        <p>Calculate net operating income, cash flow, and operating expense ratios to evaluate property performance.</p>
+                    </div>
+                    
+                    <div class="category-item">
+                        <h3>Return Metrics</h3>
+                        <p>Measure investment performance with cash-on-cash return, ROI, IRR, NPV, and equity multiple calculations.</p>
+                    </div>
+                    
+                    <div class="category-item">
+                        <h3>Lender Metrics</h3>
+                        <p>Underwriting and qualification tools including debt yield, DSCR, loan-to-value, and debt-to-income ratios.</p>
+                    </div>
+                    
+                    <div class="category-item">
+                        <h3>Risk Analysis</h3>
+                        <p>Break-even analysis to determine minimum occupancy levels and assess operational risk tolerance.</p>
+                    </div>
+                    
+                    <div class="category-item">
+                        <h3>Statistical & Mathematical</h3>
+                        <p>Basic statistical functions, mathematical operations, and capital accumulation modeling for supporting analysis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="resultsContainer" style="display: none;">
+            <!-- Results will be displayed here -->
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Investment Calculator Suite</p>
+    </footer>
+
+    <script src="js/calculators.js"></script>
+    <script src="js/executors.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
